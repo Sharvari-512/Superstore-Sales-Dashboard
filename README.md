@@ -4,7 +4,8 @@ Overview
 This project presents a sales and profitability analysis dashboard built using Power BI.
 The objective is to transform transactional sales data into clear business insights through structured data visualization and storytelling.
 
-Dataset: Superstore Sales Dataset containing:
+Dataset: 
+Superstore Sales Dataset containing:
  -Order Date
  -Region & Segment
  -Category & Sub-Category
@@ -32,5 +33,6 @@ Key Insights
 
 Business Recommendation
  -Strengthen margin control by optimizing discount strategies and prioritizing high-profit categories while addressing loss-making sub-categories.
+
 
 This dashboard demonstrates structured analysis, effective visualization practices, and business-focused storytelling using Power BI.
